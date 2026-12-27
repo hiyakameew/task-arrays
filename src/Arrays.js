@@ -30,7 +30,6 @@ export function arrayPushing(array1, array2) {
 
     for (let i = 0; i < 5; i++) {
         result.push(array1[i]);
-        w;
         result.push(array2[i]);
     }
 
